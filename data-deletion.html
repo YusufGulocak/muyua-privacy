@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Pixel Words — Veri Silme Talebi / Data Deletion Request</title>
+<title>Pixel Words — Veri Silme / Data Deletion</title>
 <style>
   :root { color-scheme: dark light; }
   body { font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; background: #180d2c; color: #ebdcff; }
@@ -11,7 +11,7 @@
   h2 { margin-top: 1.8em; border-top: 2px solid #3a2f50; padding-top: 1em; }
   a { color: #ffaedc; }
   code { background: #2f2444; padding: 1px 5px; border-radius: 3px; }
-  .lang { display: flex; gap: 12px; margin-bottom: 8px; }
+  .lang { display: flex; gap: 12px; margin-bottom: 8px; flex-wrap: wrap; }
   .box { background: #2f2444; border-left: 4px solid #ffaedc; padding: 12px 16px; border-radius: 4px; margin: 16px 0; }
   .meta { color: #dabfcc; font-size: 14px; }
   li { margin: 4px 0; }
@@ -20,75 +20,93 @@
 </head>
 <body>
 
-<div class="lang"><a href="#tr">Türkçe</a> · <a href="#en">English</a> · <a href="index.html">Gizlilik Politikası</a></div>
+<div class="lang"><a href="#tr">Türkçe</a> · <a href="#en">English</a> · <a href="./">Gizlilik Politikası / Privacy Policy</a></div>
 
 <!-- ══════════════ TÜRKÇE ══════════════ -->
 <section id="tr">
-<h1>Pixel Words — Veri Silme Talebi</h1>
-<p class="meta">Geliştirici: Muyua Pixel Studio · İletişim: <a href="mailto:muyuapixelstudio@gmail.com">muyuapixelstudio@gmail.com</a></p>
+<h1>Pixel Words — Verilerimi Silme</h1>
+<p class="meta">Muyua Pixel Studio · <a href="mailto:muyuapixelstudio@gmail.com">muyuapixelstudio@gmail.com</a></p>
 
-<p>Pixel Words, hesap/üyelik gerektirmez. Bu sayfa, sunucumuzda tutulan verilerin silinmesini nasıl isteyebileceğinizi anlatır.</p>
+<p>Pixel Words hesap gerektirmez. Sunucumuzdaki verileriniz yalnızca cihazınızda üretilen rastgele bir kimliğe bağlıdır. Silmenin iki yolu vardır.</p>
 
-<h2>Nasıl talep edilir</h2>
+<h2>1. Uygulamadan, anında (önerilen)</h2>
 <div class="box">
-  <p><strong>E-posta gönderin:</strong> <a href="mailto:muyuapixelstudio@gmail.com?subject=Pixel%20Words%20veri%20silme%20talebi">muyuapixelstudio@gmail.com</a></p>
-  <p><strong>Konu:</strong> <code>Pixel Words veri silme talebi</code></p>
-  <p><strong>Mesajda şunları yazın:</strong></p>
+  <p>Oyunda <strong>Ayarlar → Gizlilik → Verilerimi sil</strong> düğmesine dokunun ve onaylayın.</p>
   <ul>
-    <li>Oyunda <em>Ayarlar → Oyuncu adı</em> bölümünde gördüğünüz <strong>oyuncu adı</strong> (boşsa "Anonim" yazın)</li>
-    <li>Mümkünse <strong>toplam puanınız</strong> ve oyun diliniz (TR/EN/ES/DE)</li>
+    <li>Sunucudaki bulut kaydınız, skor tablosundaki satırınız, oyun analitiği kayıtlarınız ve aktarma kodlarınız <strong>hemen ve kalıcı olarak</strong> silinir.</li>
+    <li>Ardından bu telefondaki oyun verileri silinir ve oyun sıfırdan açılır.</li>
+    <li>İnternet bağlantısı yoksa hiçbir şey silinmez, tekrar deneyebilirsiniz.</li>
   </ul>
+  <p>Cihaz anahtarınız doğrulandığı için başka biri sizin verinizi silemez.</p>
 </div>
-<p>Skor tablosu satırınızı sizinle eşleştirmek için bu bilgilere ihtiyacımız var, çünkü hesap ya da e-posta adresi toplamıyoruz.</p>
+
+<h2>2. E-postayla (uygulamaya erişiminiz yoksa)</h2>
+<div class="box">
+  <p><a href="mailto:muyuapixelstudio@gmail.com?subject=Pixel%20Words%20veri%20silme%20talebi">muyuapixelstudio@gmail.com</a> adresine <code>Pixel Words veri silme talebi</code> konulu bir e-posta gönderin. Mesaja şunları yazın:</p>
+  <ul>
+    <li>Oyunda kullandığınız <strong>takma ad</strong> (boşsa "Anonim")</li>
+    <li>Yaklaşık <strong>toplam puanınız</strong> ve oyun diliniz (TR/EN/ES/DE)</li>
+  </ul>
+  <p>Kimlik bilgisi toplamadığımız için kaydı size bu bilgilerle eşleştiririz. Eşleştiremezsek sizden ek bilgi isteriz. Talebinizi <strong>en geç 30 gün</strong> içinde ücretsiz sonuçlandırıp e-postayla bildiririz.</p>
+</div>
 
 <h2>Neler silinir</h2>
 <ul>
-  <li>Global skor tablosundaki <strong>satırınız</strong> (oyuncu adı, toplam puan, dil, rastgele cihaz kimliği)</li>
-  <li>Aynı rastgele cihaz kimliğiyle ilişkili <strong>anonim analitik kayıtları</strong> (bölüm başlat/kazan/kaybet, süre, ipucu, mod)</li>
+  <li><strong>Bulut kayıt</strong> (şifreli yedek: ilerleme, jeton ve elmas, ayarlar, takma ad, satın alma ödül kayıtları)</li>
+  <li>Skor tablosundaki <strong>satırınız</strong> (takma ad, toplam puan, dil, cihaz kimliği, cihaz anahtarının özeti)</li>
+  <li>Cihaz kimliğinize bağlı <strong>oyun analitiği</strong> kayıtları</li>
+  <li><strong>Aktarma kodlarınız</strong></li>
 </ul>
-
-<h2>Süre</h2>
-<p>Talebinizi aldıktan sonra verilerinizi <strong>30 gün içinde</strong> sileriz ve silindiğini e-postayla bildiririz.</p>
+<p>Satın aldığınız <strong>Başlangıç Paketi</strong> Google Play hesabınıza bağlı kalır ve "Satın alımları geri yükle" ile geri gelir. <strong>Harcanmamış elmas ve jetonlar</strong> oyun kaydınızın parçasıdır ve silinir.</p>
 
 <h2>Bizim silemeyeceğimiz veriler</h2>
 <ul>
-  <li><strong>Cihazınızdaki oyun verileri</strong> (ilerleme, jeton/elmas, ayarlar): Uygulamayı kaldırdığınızda silinir; ya da Ayarlar'daki "İlerlemeyi sıfırla" ile silebilirsiniz.</li>
-  <li><strong>Google'da tutulan veriler</strong> (Google Play satın alma kayıtları, Google AdMob reklam verileri): Bunları Google yönetir. Bkz. <a href="https://myaccount.google.com/data-and-privacy">myaccount.google.com/data-and-privacy</a> ve <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>.</li>
+  <li><strong>Google'daki veriler</strong> (Google Play satın alma kayıtları, Google AdMob reklam verileri): Google yönetir. Bkz. <a href="https://myaccount.google.com/data-and-privacy">myaccount.google.com/data-and-privacy</a>. Reklam kimliğinizi telefonunuzun Ayarlar → Google → Reklamlar bölümünden sıfırlayabilir veya silebilirsiniz.</li>
+  <li><strong>Barındırma sağlayıcısının kısa süreli sistem kayıtları</strong> (IP adresi, bağlantı zamanı): birkaç gün içinde kendiliğinden silinir.</li>
 </ul>
 </section>
 
 <!-- ══════════════ ENGLISH ══════════════ -->
 <section id="en">
-<h1>Pixel Words — Data Deletion Request</h1>
-<p class="meta">Developer: Muyua Pixel Studio · Contact: <a href="mailto:muyuapixelstudio@gmail.com">muyuapixelstudio@gmail.com</a></p>
+<h1>Pixel Words — Delete My Data</h1>
+<p class="meta">Muyua Pixel Studio · <a href="mailto:muyuapixelstudio@gmail.com">muyuapixelstudio@gmail.com</a></p>
 
-<p>Pixel Words does not require an account. This page explains how to ask for the data we keep on our servers to be deleted.</p>
+<p>Pixel Words does not require an account. The data on our server is linked only to a random ID generated on your device. There are two ways to delete it.</p>
 
-<h2>How to request</h2>
+<h2>1. In the App, instantly (recommended)</h2>
 <div class="box">
-  <p><strong>Send an email to:</strong> <a href="mailto:muyuapixelstudio@gmail.com?subject=Pixel%20Words%20data%20deletion%20request">muyuapixelstudio@gmail.com</a></p>
-  <p><strong>Subject:</strong> <code>Pixel Words data deletion request</code></p>
-  <p><strong>Please include:</strong></p>
+  <p>In the game, tap <strong>Settings → Privacy → Delete my data</strong> and confirm.</p>
   <ul>
-    <li>The <strong>player name</strong> shown in the game under <em>Settings → Player name</em> (write "Anonim" if it is empty)</li>
-    <li>If possible, your <strong>total score</strong> and game language (TR/EN/ES/DE)</li>
+    <li>Your cloud save, leaderboard row, gameplay analytics records and transfer codes on our server are deleted <strong>immediately and permanently</strong>.</li>
+    <li>Then the game data on this phone is deleted and the game starts fresh.</li>
+    <li>If there is no internet connection nothing is deleted, and you can try again.</li>
   </ul>
+  <p>Your device key is verified, so no one else can delete your data.</p>
 </div>
-<p>We need this to match the leaderboard row to you, because we do not collect accounts or email addresses.</p>
+
+<h2>2. By email (if you cannot access the App)</h2>
+<div class="box">
+  <p>Email <a href="mailto:muyuapixelstudio@gmail.com?subject=Pixel%20Words%20data%20deletion%20request">muyuapixelstudio@gmail.com</a> with the subject <code>Pixel Words data deletion request</code> and include:</p>
+  <ul>
+    <li>The <strong>nickname</strong> you use in the game ("Anonim" if empty)</li>
+    <li>Your approximate <strong>total score</strong> and game language (TR/EN/ES/DE)</li>
+  </ul>
+  <p>We do not collect identity details, so we match the record to you with this information and may ask for more if we cannot. We complete your request free of charge <strong>within 30 days</strong> and confirm by email.</p>
+</div>
 
 <h2>What is deleted</h2>
 <ul>
-  <li>Your <strong>row on the global leaderboard</strong> (player name, total score, language, random device ID)</li>
-  <li>The <strong>anonymous analytics records</strong> linked to the same random device ID (level start/win/fail, duration, hints, mode)</li>
+  <li><strong>Cloud save</strong> (encrypted backup: progress, coins and gems, settings, nickname, purchase reward records)</li>
+  <li>Your <strong>leaderboard row</strong> (nickname, total score, language, device ID, hash of the device key)</li>
+  <li><strong>Gameplay analytics</strong> records linked to your device ID</li>
+  <li>Your <strong>transfer codes</strong></li>
 </ul>
-
-<h2>Timing</h2>
-<p>We delete your data <strong>within 30 days</strong> of receiving your request and confirm by email.</p>
+<p>The <strong>Starter Pack</strong> you bought stays linked to your Google Play account and comes back with "Restore purchases". <strong>Unspent gems and coins</strong> are part of your game save and are deleted.</p>
 
 <h2>Data we cannot delete</h2>
 <ul>
-  <li><strong>Game data on your device</strong> (progress, coins/gems, settings): removed when you uninstall the app, or use "Reset progress" in Settings.</li>
-  <li><strong>Data held by Google</strong> (Google Play purchase records, Google AdMob ad data): managed by Google. See <a href="https://myaccount.google.com/data-and-privacy">myaccount.google.com/data-and-privacy</a> and <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>.</li>
+  <li><strong>Data held by Google</strong> (Google Play purchase records, Google AdMob ad data): managed by Google. See <a href="https://myaccount.google.com/data-and-privacy">myaccount.google.com/data-and-privacy</a>. You can reset or delete your advertising ID in your phone's Settings → Google → Ads.</li>
+  <li><strong>Short-term system logs of our hosting provider</strong> (IP address, connection time): deleted automatically within a few days.</li>
 </ul>
 </section>
 
