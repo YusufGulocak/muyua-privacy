@@ -33,7 +33,7 @@
 <!-- ══════════════ TÜRKÇE ══════════════ -->
 <section id="tr">
 <h1>Pixel Words — Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
-<p class="meta">Son güncelleme: 23 Aralık 2026</p>
+<p class="meta">Son güncelleme: 25 Aralık 2026</p>
 
 <p>Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun ("KVKK") 10. maddesi ve Aydınlatma Yükümlülüğünün Yerine Getirilmesinde Uyulacak Usul ve Esaslar Hakkında Tebliğ uyarınca, Pixel Words ("Uygulama") oyununda hangi kişisel verilerin, hangi amaçla, hangi hukuki sebeple işlendiğini, kimlere aktarıldığını, ne kadar saklandığını ve haklarınızı açıklar.</p>
 
@@ -102,11 +102,11 @@ E-posta: <a href="mailto:muyuapixelstudio@gmail.com">muyuapixelstudio@gmail.com<
   <td>Google'ın kendi politikasına göre (<a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>).</td>
 </tr>
 <tr>
-  <td><strong>Satın alma bilgisi</strong> (Google Play): satın alınan ürünün kimliği ve satın alma jetonu</td>
+  <td><strong>Satın alma bilgisi</strong> (Google Play): satın alınan ürünün kimliği, satın alma jetonu, sipariş numarası ve satın alma zamanı; oyuncu kimliğinizle birlikte</td>
   <td>Satın aldığınızda Google Play iletir. Kart veya ödeme bilgilerinize <strong>erişmeyiz</strong>.</td>
-  <td>Satın alımın geçerliliğini doğrulamak ve ödülü yalnızca bir kez vermek.</td>
+  <td>Satın alımın geçerliliğini doğrulamak (sunucumuz jetonu Google Play Developer API'ye sorar) ve aynı satın alımın ödülünü yalnızca bir kez, yalnızca bir oyuncuya vermek; sahte satın almayı önlemek.</td>
   <td>Sözleşmenin ifası (5/2-c)</td>
-  <td>İşlem kaydı oyun kaydınızın içinde, onunla birlikte silinir. Satın alma kaydının kendisi Google Play hesabınızda tutulur.</td>
+  <td>Doğrulama kaydı sunucumuzda (Supabase) tutulur ve "Verilerimi sil" ile silinir. Satın alma kaydının kendisi Google Play hesabınızda tutulur.</td>
 </tr>
 </tbody>
 </table>
@@ -179,7 +179,7 @@ E-posta: <a href="mailto:muyuapixelstudio@gmail.com">muyuapixelstudio@gmail.com<
 <!-- ══════════════ ENGLISH ══════════════ -->
 <section id="en">
 <h1>Pixel Words — Privacy Policy</h1>
-<p class="meta">Last updated: December 23, 2026</p>
+<p class="meta">Last updated: December 25, 2026</p>
 
 <p>This policy explains which personal data the Pixel Words game (the "App") processes, why, on what legal basis, who receives it, how long it is kept, and your rights. It is written to meet the Turkish Personal Data Protection Law No. 6698 ("KVKK") and the EU/UK General Data Protection Regulation ("GDPR").</p>
 
@@ -248,11 +248,11 @@ Email: <a href="mailto:muyuapixelstudio@gmail.com">muyuapixelstudio@gmail.com</a
   <td>Under Google's policy (<a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>).</td>
 </tr>
 <tr>
-  <td><strong>Purchase information</strong> (Google Play): product ID and purchase token</td>
+  <td><strong>Purchase information</strong> (Google Play): product ID, purchase token, order number and purchase time, together with your player ID</td>
   <td>Sent by Google Play when you buy. We do <strong>not</strong> have access to your card or payment details.</td>
-  <td>To verify the purchase and grant the reward only once.</td>
+  <td>To verify the purchase (our server checks the token with the Google Play Developer API), grant its reward only once and to one player only, and prevent fake purchases.</td>
   <td>Contract</td>
-  <td>The transaction record is part of your game save and is deleted with it. The purchase itself is kept in your Google Play account.</td>
+  <td>The verification record is kept on our server (Supabase) and is deleted with "Delete my data". The purchase itself is kept in your Google Play account.</td>
 </tr>
 </tbody>
 </table>
